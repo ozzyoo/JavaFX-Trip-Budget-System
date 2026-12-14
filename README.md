@@ -1,24 +1,20 @@
-# JavaFX Trip Budget System
+# 旅遊分帳與每日預算評估系統
 
-A JavaFX Maven application for travel cost sharing and daily budget evaluation.
+這是一個使用 JavaFX 製作的旅遊分帳與每日預算評估小工具。
 
-## Features
+![執行畫面](screenshot.png)
 
-- Domestic or foreign travel selection
-- Trip days and traveler count
-- Transportation and accommodation totals
-- Food and entertainment totals
-- Optional 10% reserve fund
-- Per-person and per-person-daily averages
-- Economy, moderate, or luxury budget levels
-- Financial report and money-saving suggestions
+## 程式檔案
 
-## Run
+- `AppTrip.java`：畫面與按鈕事件
+- `TripBudget.java`：計算旅遊總額、每人平均花費、每人每日平均花費、預算等級及理財建議
+
+## 執行方式
 
 ```powershell
 mvn clean javafx:run
 ```
 
-## Main Class
+## 作者
 
-`mis.javafxbmi.AppTrip`
+（請填寫系級、姓名）
